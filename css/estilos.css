@@ -158,3 +158,9 @@ h2 { color: var(--verde-osc); }
   .ficha { grid-template-columns: 1fr; }
   .menu { gap: .8rem; font-size: .95rem; }
 }
+
+.hero img,
+.tarjeta img,
+.ficha img {
+  height: auto;
+}
