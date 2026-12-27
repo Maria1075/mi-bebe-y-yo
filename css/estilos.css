@@ -1,0 +1,160 @@
+/* Mi Bebé y yo · Tarea 02 PAW · Maria Camila Soto Zapata */
+:root {
+  --verde: #2f6f5e;
+  --verde-osc: #214f43;
+  --crema: #f7efe5;
+  --melocoton: #f2b8a0;
+  --texto: #2b2b2b;
+  --gris: #6b6b6b;
+  --borde: #e3d9cc;
+  --radio: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  color: var(--texto);
+  background: #fffdf9;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+a { color: var(--verde); }
+
+.contenedor { width: min(1100px, 100% - 32px); margin-inline: auto; }
+
+/* Aviso de práctica ficticia */
+.aviso-practica {
+  background: #fff3cd;
+  border-bottom: 1px solid #e8d48a;
+  color: #5c4a00;
+  font-size: .9rem;
+  text-align: center;
+  padding: .5rem 1rem;
+}
+
+/* Cabecera */
+.cabecera { background: var(--verde); color: #fff; }
+.cabecera .contenedor { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 0; flex-wrap: wrap; }
+.marca { display: flex; align-items: center; gap: .7rem; color: #fff; text-decoration: none; font-weight: 700; font-size: 1.3rem; }
+.marca img { width: 48px; height: 48px; }
+.menu { display: flex; gap: 1.2rem; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
+.menu a { color: #fff; text-decoration: none; font-weight: 600; }
+.menu a:hover, .menu a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Botones */
+.boton {
+  display: inline-block;
+  background: var(--melocoton);
+  color: #3a2016;
+  font-weight: 700;
+  padding: .85rem 1.6rem;
+  border-radius: 999px;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.boton:hover { background: #ec9f81; }
+.boton.secundario { background: transparent; color: var(--verde); border: 2px solid var(--verde); }
+
+/* Hero */
+.hero { background: var(--crema); padding: 3rem 0; }
+.hero .contenedor { display: grid; grid-template-columns: 1.1fr .9fr; gap: 2.5rem; align-items: center; }
+.hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.15; margin: 0 0 1rem; color: var(--verde-osc); }
+.hero p.lead { font-size: 1.15rem; color: #444; }
+.hero img { border-radius: var(--radio); box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+.precio { font-size: 2rem; font-weight: 800; color: var(--verde-osc); margin: .5rem 0 1rem; }
+.precio small { font-size: 1rem; color: var(--gris); font-weight: 400; }
+.acciones { display: flex; gap: .8rem; flex-wrap: wrap; align-items: center; }
+
+section { padding: 2.5rem 0; }
+h2 { color: var(--verde-osc); }
+
+/* Tarjetas */
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; }
+.tarjeta { background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.2rem; }
+.tarjeta h3 { margin-top: 0; color: var(--verde); }
+.icono { font-size: 2rem; }
+
+/* Ficha de producto (cunas) */
+.ficha { display: grid; grid-template-columns: 320px 1fr; gap: 1.5rem; align-items: start; background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.2rem; margin-bottom: 1.5rem; scroll-margin-top: 1rem; }
+.ficha img { border-radius: 10px; }
+.ficha h2 { margin-top: 0; }
+.ref { color: var(--gris); font-size: .9rem; }
+.stock { display: inline-block; padding: .15rem .7rem; border-radius: 999px; font-size: .85rem; font-weight: 700; }
+.stock.si { background: #dff2e8; color: #1d6b43; }
+.stock.reserva { background: #fdebd8; color: #8a4b0f; }
+
+/* Tabla de características */
+.tabla { width: 100%; border-collapse: collapse; background: #fff; }
+.tabla th, .tabla td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid var(--borde); }
+.tabla th { width: 40%; color: var(--verde-osc); }
+
+/* Espacios publicitarios simulados (AdSense opción A) */
+.anuncio-simulado {
+  position: relative;
+  border: 2px dashed #b9a98f;
+  background: repeating-linear-gradient(45deg, #fbf7f1, #fbf7f1 12px, #f4ece0 12px, #f4ece0 24px);
+  border-radius: 10px;
+  padding: 1.6rem 1rem 1rem;
+  text-align: center;
+  color: #5e5240;
+  margin: 1.5rem auto;
+}
+.anuncio-simulado .etiqueta {
+  position: absolute; top: .4rem; left: .6rem;
+  font-size: .75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  background: #5e5240; color: #fff; padding: .1rem .5rem; border-radius: 4px;
+}
+.anuncio-simulado .medida { font-size: .8rem; color: #8a7b63; }
+.anuncio-horizontal { max-width: 728px; min-height: 120px; }
+
+/* Viñeta simulada (anuncio a pantalla completa entre páginas) */
+.vineta-fondo {
+  position: fixed; inset: 0; background: rgba(0,0,0,.65);
+  display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px;
+}
+.vineta-fondo.visible { display: flex; }
+.vineta {
+  background: #fff; border-radius: 14px; max-width: 420px; width: 100%;
+  padding: 1rem 1.2rem 1.4rem; box-shadow: 0 20px 50px rgba(0,0,0,.3);
+}
+.vineta .barra { display: flex; justify-content: space-between; align-items: center; font-size: .85rem; color: var(--gris); }
+.vineta .cerrar { background: none; border: 1px solid #ccc; border-radius: 999px; padding: .2rem .8rem; cursor: pointer; }
+.vineta .anuncio-simulado { margin: 1rem 0; min-height: 260px; display: flex; flex-direction: column; justify-content: center; }
+
+/* Pie */
+.pie { background: var(--verde-osc); color: #e9f1ee; padding: 2rem 0; font-size: .9rem; margin-top: 2rem; }
+.pie a { color: #fff; }
+
+/* Formulario simulado */
+.form-reserva { display: grid; gap: .8rem; max-width: 460px; }
+.form-reserva input, .form-reserva select { padding: .7rem; border: 1px solid var(--borde); border-radius: 8px; font: inherit; }
+.mensaje-ficticio { display: none; background: #dff2e8; color: #1d6b43; padding: .8rem 1rem; border-radius: 8px; }
+
+/* Maqueta Shopping */
+.maqueta-google { font-family: Arial, Helvetica, sans-serif; background: #fff; }
+.buscador { display: flex; align-items: center; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid #eee; flex-wrap: wrap; }
+.buscador .logo-g { font-size: 1.6rem; font-weight: 700; letter-spacing: -1px; }
+.caja-busqueda { flex: 1; min-width: 220px; border: 1px solid #dfe1e5; border-radius: 24px; padding: .6rem 1.2rem; box-shadow: 0 1px 6px rgba(32,33,36,.18); }
+.pestanas { display: flex; gap: 1.4rem; font-size: .9rem; color: #5f6368; padding: .6rem 0; border-bottom: 1px solid #eee; }
+.pestanas .activa { color: #1a73e8; border-bottom: 3px solid #1a73e8; padding-bottom: .4rem; }
+.patrocinado { font-size: .85rem; font-weight: 700; color: #202124; margin: 1rem 0 .6rem; }
+.carrusel { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: .9rem; }
+.producto-ad { border: 1px solid #dadce0; border-radius: 10px; overflow: hidden; background: #fff; }
+.producto-ad img { aspect-ratio: 1; object-fit: cover; width: 100%; }
+.producto-ad .info { padding: .6rem .7rem .8rem; font-size: .88rem; }
+.producto-ad .titulo { color: #1a0dab; line-height: 1.3; margin-bottom: .3rem; }
+.producto-ad .precio-ad { font-weight: 700; font-size: 1rem; color: #202124; }
+.producto-ad .tienda { color: #5f6368; }
+.producto-ad .envio { color: #188038; font-size: .8rem; }
+.nota-maqueta { font-size: .85rem; color: var(--gris); margin-top: 1.5rem; }
+
+@media (max-width: 760px) {
+  .hero .contenedor { grid-template-columns: 1fr; }
+  .ficha { grid-template-columns: 1fr; }
+  .menu { gap: .8rem; font-size: .95rem; }
+}

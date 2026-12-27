@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Bebé y yo | Tienda de productos para bebés en Almería</title>
+  <meta name="description" content="Mi Bebé y yo: cunas de colecho, mochilas de porteo y todo lo que necesitas para tu bebé en Almería. Práctica ficticia de DAW.">
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!--
+    APARTADO 4 · OPCIÓN A (simulación de AdSense)
+    En una integración real, aquí iría el código de verificación/anuncios automáticos que da AdSense:
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+            crossorigin="anonymous"></script>
+    Solo lo pondría en index.html si quiero que los anuncios salgan únicamente en la página principal.
+    En esta práctica NO se carga ningún código real de Google: los anuncios son simulados.
+  -->
+</head>
+<body>
+  <div class="aviso-practica" role="note">
+    ⚠️ Práctica ficticia del ciclo DAW (Posicionamiento y analítica web). «Mi Bebé y yo» no es una tienda real: no se realizan compras ni se muestran anuncios reales.
+  </div>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html"><img src="img/logo.png" alt="Logotipo de Mi Bebé y yo">Mi Bebé y yo</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="cunas.html" data-interna>Cunas de colecho</a></li>
+          <li><a href="mochila-porteo.html" data-interna>Mochilas de porteo</a></li>
+          <li><a href="maqueta-shopping.html" data-interna>Maqueta Shopping</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="contenedor">
+        <div>
+          <h1>Todo para tu bebé, en el corazón de Almería</h1>
+          <p class="lead">Cunas de colecho, mochilas de porteo y asesoramiento cercano para familias que acaban de crecer. Ven a la tienda o compra online.</p>
+          <div class="acciones">
+            <a class="boton" href="cunas.html" data-interna>Ver cunas de colecho</a>
+            <a class="boton secundario" href="mochila-porteo.html" data-interna>Descubrir la mochila Abrazo</a>
+          </div>
+        </div>
+        <img src="img/cuna-luna.jpg" alt="Ilustración de la cuna de colecho Luna" width="800" height="800">
+      </div>
+    </section>
+
+    <!-- ESPACIO PUBLICITARIO 1: banner horizontal debajo del bloque principal -->
+    <div class="contenedor">
+      <aside class="anuncio-simulado anuncio-horizontal" aria-label="Publicidad simulada">
+        <span class="etiqueta">Publicidad simulada</span>
+        <strong>Espacio publicitario 1 · Banner horizontal (anuncio display adaptable)</strong>
+        <p>Aquí AdSense mostraría un anuncio relacionado con el contenido o con los intereses del visitante.</p>
+        <span class="medida">Formato adaptable · referencia 728 × 90 en escritorio / 320 × 100 en móvil</span>
+        <!--
+          Bloque real equivalente (NO activo en esta práctica):
+          <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+               data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        -->
+      </aside>
+    </div>
+
+    <section>
+      <div class="contenedor">
+        <h2>Nuestros productos estrella</h2>
+        <div class="rejilla">
+          <article class="tarjeta">
+            <img src="img/cuna-luna.jpg" alt="Cuna de colecho Luna" width="800" height="800">
+            <h3>Cuna de colecho Luna</h3>
+            <p>Madera de haya, 3 en 1 y regulable en 6 alturas.</p>
+            <a href="cunas.html#mbyy-cc-001" data-interna>Ver ficha · 189,00 €</a>
+          </article>
+          <article class="tarjeta">
+            <img src="img/cuna-nube.jpg" alt="Cuna de colecho Nube" width="800" height="800">
+            <h3>Cuna de colecho Nube</h3>
+            <p>Plegable, con ruedas y bolsa de viaje incluida.</p>
+            <a href="cunas.html#mbyy-cc-002" data-interna>Ver ficha · 149,00 €</a>
+          </article>
+          <article class="tarjeta">
+            <img src="img/mochila-abrazo.jpg" alt="Mochila de porteo Abrazo" width="800" height="800">
+            <h3>Mochila de porteo Abrazo</h3>
+            <p>Ergonómica, de 3,5 a 20 kg, tejido transpirable.</p>
+            <a href="mochila-porteo.html" data-interna>Ver mochila · 119,00 €</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--crema)">
+      <div class="contenedor">
+        <h2>¿Por qué comprar en Mi Bebé y yo?</h2>
+        <div class="rejilla">
+          <div class="tarjeta"><div class="icono">📍</div><h3>Tienda en Almería</h3><p>Prueba los productos antes de comprar y llévatelos en el momento.</p></div>
+          <div class="tarjeta"><div class="icono">🤱</div><h3>Asesoría de porteo</h3><p>Te enseñamos a colocar la mochila de forma segura, sin coste.</p></div>
+          <div class="tarjeta"><div class="icono">🚚</div><h3>Envío en 24-48 h</h3><p>Envío gratuito en la provincia de Almería a partir de 50 €.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPACIO PUBLICITARIO 2: anuncio de viñeta (pantalla completa al navegar a otra página) -->
+    <section>
+      <div class="contenedor">
+        <h2>Espacio publicitario 2 · Anuncio de viñeta (simulado)</h2>
+        <p>Los anuncios de viñeta son anuncios a pantalla completa que AdSense muestra <strong>entre dos páginas</strong>,
+          cuando el visitante pulsa un enlace interno. Para simularlo, la primera vez que pulses un enlace del menú o de los productos
+          aparecerá la viñeta antes de cambiar de página. También puedes verla con este botón:</p>
+        <button class="boton secundario" type="button" id="probarVineta">Ver la viñeta simulada</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p><strong>Mi Bebé y yo</strong> · Tienda ficticia de productos para bebés · Almería</p>
+      <p>Tarea 02 · Posicionamiento y analítica web · CFGS DAW · Curso 2026/2027 · Maria Camila Soto Zapata</p>
+    </div>
+  </footer>
+
+  <!-- Viñeta simulada -->
+  <div class="vineta-fondo" id="vineta" role="dialog" aria-modal="true" aria-labelledby="tituloVineta">
+    <div class="vineta">
+      <div class="barra">
+        <span id="tituloVineta">Anuncio · Publicidad simulada</span>
+        <button class="cerrar" type="button" id="cerrarVineta">Cerrar ✕</button>
+      </div>
+      <div class="anuncio-simulado">
+        <span class="etiqueta">Publicidad simulada</span>
+        <strong>Anuncio de viñeta (pantalla completa)</strong>
+        <p>Aparece al pasar de una página a otra del sitio. El usuario puede cerrarlo en cualquier momento.</p>
+        <span class="medida">Formato de anuncios automáticos · solo en transiciones entre páginas</span>
+      </div>
+      <button class="boton" type="button" id="continuarVineta" style="width:100%">Continuar a la página</button>
+    </div>
+  </div>
+
+  <script>
+    // Simulación de un anuncio de viñeta: se muestra una vez por sesión al pulsar un enlace interno.
+    (function () {
+      var vineta = document.getElementById('vineta');
+      var destino = null;
+
+      function yaMostrada() {
+        try { return sessionStorage.getItem('vinetaMostrada') === '1'; } catch (e) { return false; }
+      }
+      function marcarMostrada() {
+        try { sessionStorage.setItem('vinetaMostrada', '1'); } catch (e) { /* sin almacenamiento */ }
+      }
+      function abrir(url) { destino = url; vineta.classList.add('visible'); document.getElementById('cerrarVineta').focus(); }
+      function seguir() { vineta.classList.remove('visible'); if (destino) { window.location.href = destino; } }
+
+      document.querySelectorAll('a[data-interna]').forEach(function (enlace) {
+        enlace.addEventListener('click', function (ev) {
+          if (yaMostrada()) { return; }
+          ev.preventDefault();
+          marcarMostrada();
+          abrir(enlace.href);
+        });
+      });
+      document.getElementById('probarVineta').addEventListener('click', function () { abrir(null); });
+      document.getElementById('cerrarVineta').addEventListener('click', seguir);
+      document.getElementById('continuarVineta').addEventListener('click', seguir);
+      // Permite abrir la viñeta directamente con index.html#ver-vineta (útil para hacer la captura)
+      if (window.location.hash === '#ver-vineta') { abrir(null); }
+      document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && vineta.classList.contains('visible')) { seguir(); } });
+    })();
+  </script>
+</body>
+</html>
